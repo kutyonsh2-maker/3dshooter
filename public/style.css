@@ -1,0 +1,9 @@
+body { margin:0; overflow:hidden; font-family:Arial, Helvetica, sans-serif }
+#hud { position: absolute; left:10px; top:10px; color:#fff; z-index:10 }
+#bottom-right{ position: absolute; right:10px; bottom:10px }
+#boostIcon{ width:48px; height:48px; background:rgba(0,0,0,0.6); color:#fff; display:flex; align-items:center; justify-content:center; border-radius:6px; cursor:pointer }
+.overlay{ position:fixed; left:0; top:0; right:0; bottom:0; display:flex; align-items:center; justify-content:center; z-index:20 }
+.overlay .panel{ background:#222; color:#fff; padding:16px; border-radius:8px; min-width:240px }
+.hidden{ display:none }
+#top-left{ background:rgba(0,0,0,0.6); padding:8px; border-radius:6px }
+.shop-item{ margin-bottom:8px }
